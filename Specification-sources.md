@@ -1,6 +1,6 @@
 [Popolo Project](http://popoloproject.com/) - inspiration for this project as a way of defining standard localgov APIs and schemas.
 
-* [schema.org]http://schema.org/docs/schemas.html
+* [schema.org](http://schema.org/docs/schemas.html)
 
 Vocabularies
 
