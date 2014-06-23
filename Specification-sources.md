@@ -1,12 +1,14 @@
 [Popolo Project](http://popoloproject.com/) - inspiration for this project as a way of defining standard localgov APIs and schemas.
 
+*[schema.org]http://schema.org/docs/schemas.html
+
 Vocabularies
 
 * http://lov.okfn.org/dataset/lov/
 
 UK
 
-* [ESD service list](http://www.esd.org.uk/Standards/lgsl/3.09/)
+* [ESD service list](http://standards.esd.org.uk/?uri=list%2FenglishAndWelshServices)
 
 USA
 
