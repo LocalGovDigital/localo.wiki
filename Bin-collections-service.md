@@ -1,3 +1,8 @@
+# User needs
+
+* Can find the date and time of the next collection.
+* Can find what type of waste is collected.
+
 # Examples
 
 **Guildford**
