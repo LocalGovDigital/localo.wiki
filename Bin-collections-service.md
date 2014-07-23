@@ -1,4 +1,14 @@
-User needs are being captured on this [Trello board](https://trello.com/b/8DuTcnDr/localo).
+User needs are being captured on this [Trello board](https://trello.com/b/ldWjcVF8/localo-waste).
+
+# Performance dashboard
+
+Sollihull have worked with GDS to create a prototype missed bin reporting dashboard:
+
+https://www.gov.uk/performance/experimental/solihull-local-authority
+
+More information here:
+
+https://gdsdata.blog.gov.uk/2014/04/10/a-local-authority-dashboard/
 
 # Examples
 
