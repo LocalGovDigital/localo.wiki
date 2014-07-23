@@ -1,4 +1,6 @@
-# Helsinki Linked Events API
+# Examples
+
+## Helsinki Linked Events API
 
 http://api.hel.fi/linkedevents/v0.1/
 
