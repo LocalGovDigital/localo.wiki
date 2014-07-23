@@ -15,3 +15,10 @@ More information about the [project](https://gdsdata.blog.gov.uk/2014/04/10/a-lo
 Example per UPRN:
 
 https://www2.guildford.gov.uk/Services/CustomerPoint/Cleansing/Property/100061403569/ActiveCollections
+
+# Schema Proposals
+
+* WasteType
+* Schedule
+* Container
+* Collection
