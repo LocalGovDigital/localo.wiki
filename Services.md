@@ -2,12 +2,18 @@ This is about defining basic information about all the services available to a c
 
 # Existing work
 
-## Open Referral
+## schema.org
+
+http://schema.org/GovernmentService
+
+http://blog.schema.org/2013/08/vocabulary-for-describing-civic-services.html
+
+## Open Referral (USA)
 https://www.openreferral.org/
 
 A project in the US to create a specification for community resources.
 
-## Service Map
+## Service Map (Finland)
 
 http://dev.hel.fi/servicemap
 
@@ -19,4 +25,10 @@ Projects:
 
 * https://github.com/City-of-Helsinki/servicemap
 * https://github.com/City-of-Helsinki/smbackend
+
+## Open Data Communities (UK)
+
+http://opendatacommunities.org/data/dev-local-authorities
+
+All local authorities are defined and their services listed as linked data using schema.org.
 
