@@ -1,6 +1,6 @@
 ## Principles
-- Link to the existing schemas for things that exist already
-- Define schemas for things that don't exist
+- Where an existing suitable schema already exists, we will link to it
+- For those that don't exist, we will author them
 
 ## Products
 - A set of (local) government standards to create consistent data
