@@ -9,6 +9,7 @@ Vocabularies
 UK
 
 * [ESD service list](http://standards.esd.org.uk/?uri=list%2FenglishAndWelshServices)
+* [ESD interaction list](http://standards.esd.org.uk/?uri=list%2Finteractions)
 * [ESD Planning Applications](http://schemas.opendata.esd.org.uk/PlanningApplications/LocalOpenDataIncentiveSchemePlanningApplicationsSchemaGuidance.pdf)
 
 USA
