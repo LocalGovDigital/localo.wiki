@@ -45,7 +45,7 @@ A repeatable event
 * Frequency: "SECONDLY" / "MINUTELY" / "HOURLY" / "DAILY" / "WEEKLY" / "MONTHLY" / "YEARLY"
 * Interval: 1 / 2 / 3 / 4 
 
-### Container
+### WasteContainer
 A container is a physical thing that holds a waste type
 
 #### Properties
@@ -55,7 +55,7 @@ A container is a physical thing that holds a waste type
 * Color: (common name)
 * Type: (bin / bag / box / 'caddie' *cough* )
 
-### Collection
+### WasteCollection
 A collection describes what waste is collected and when
 
 #### Properties
