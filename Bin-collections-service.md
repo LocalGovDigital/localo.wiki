@@ -18,6 +18,14 @@ https://www2.guildford.gov.uk/Services/CustomerPoint/Cleansing/Property/10006140
 
 # Schema Proposals
 
+### WasteItem
+An item that can or cannot be collected as recycling or waste
+
+#### Properties
+  * Name: tissue
+  * Recycle: false
+  * Refuse: true
+
 ### WasteType
 A grouping for items to be identified as waste
 
