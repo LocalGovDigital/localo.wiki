@@ -10,11 +10,23 @@ More information about the [project](https://gdsdata.blog.gov.uk/2014/04/10/a-lo
 
 # Examples
 
+**Barnet**
+
+http://www.barnet.gov.uk/download/downloads/id/3120/new_waste_and_recycling_collection_service_-_house_and_small_flat_block
+
 **Guildford**
 
 Example per UPRN:
 
 https://www2.guildford.gov.uk/Services/CustomerPoint/Cleansing/Property/100061403569/ActiveCollections
+
+**Surrey**
+
+http://new.surreycc.gov.uk/environment-housing-and-planning/waste-and-recycling/a-z-of-waste-and-recycling-materials
+
+**Woking**
+
+http://www.woking.gov.uk/environment/wasterecycle/recyclingatoz/directory
 
 # Schema Proposals
 
