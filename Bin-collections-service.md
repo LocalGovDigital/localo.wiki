@@ -45,6 +45,7 @@ A container is a physical thing that holds a waste type
 * WasteType
 * Size: (in litres)
 * Color: (common name)
+* Type: (bin / bag / box / 'caddie' *cough* )
 
 ### Collection
 A collection describes what waste is collected and when
