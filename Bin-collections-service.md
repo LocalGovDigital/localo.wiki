@@ -20,6 +20,53 @@ Example per UPRN:
 
 https://www2.guildford.gov.uk/Services/CustomerPoint/Cleansing/Property/100061403569/ActiveCollections
 
+```
+<Collection>
+  <Bins>
+    <d3p1:Bin>
+      <d3p1:BinType>Caddy</d3p1:BinType>
+      <d3p1:Id>2140542</d3p1:Id>
+      <d3p1:Size>23L</d3p1:Size>
+      <d3p1:Status>In_Service</d3p1:Status>
+      <d3p1:WasteType>Food</d3p1:WasteType>
+      <d3p1:YearAdded i:nil="true"/>
+    </d3p1:Bin>
+    <d3p1:Bin>
+      <d3p1:BinType>Wheeled_bin</d3p1:BinType>
+      <d3p1:Id>2140540</d3p1:Id>
+      <d3p1:Size>240L</d3p1:Size>
+      <d3p1:Status>In_Service</d3p1:Status>
+      <d3p1:WasteType>Refuse</d3p1:WasteType>
+      <d3p1:YearAdded i:nil="true"/>
+    </d3p1:Bin>
+  </Bins>
+  <Day>Friday</Day>
+  <EndDate>2049-12-31T00:00:00</EndDate>
+  <Frequency>alternate weekly</Frequency>
+  <LastCollection>2014-07-25T06:00:00</LastCollection>
+  <LastCollectionEvents>
+    <d3p1:Event>
+      <d3p1:Date>2014-07-25T15:25:22</d3p1:Date>
+      <d3p1:Round>R3FRI1-250714</d3p1:Round>
+      <d3p1:Source>Street</d3p1:Source>
+      <d3p1:SubType i:nil="true"/>
+      <d3p1:Type>Street completed</d3p1:Type>
+    </d3p1:Event>
+  </LastCollectionEvents>
+  <MissedBinType>
+    <d3p1:string>REFUSE</d3p1:string>
+  </MissedBinType>
+  <NextCollections>
+    <d3p1:dateTime>2014-08-08T00:00:00</d3p1:dateTime>
+  </NextCollections>
+  <Round>R3FRI1</Round>
+  <StartDate>2013-09-20T00:00:00</StartDate>
+  <Type>Multi</Type>
+  <Uprn>100061403569</Uprn>
+  <Usrn>16001768</Usrn>
+</Collection>
+```
+
 **Surrey**
 
 http://new.surreycc.gov.uk/environment-housing-and-planning/waste-and-recycling/a-z-of-waste-and-recycling-materials
