@@ -1,5 +1,61 @@
 User needs are being captured on this [Trello board](https://trello.com/b/ldWjcVF8/localo-waste).
 
+
+# API
+
+## Collections
+
+`GET /collections`
+
+Returns a list of Collection objects.
+
+`GET /collections?uprn=1234567890`
+
+Returns a list of Collection for the given property UPRN.
+
+`POST /collections/subscribe`
+
+Subscribe to a collection.
+
+`GET /collections/missed`
+
+Returns a list of missed collectiona.
+
+`POST /collections/missed`
+
+Reports a missed collection.
+
+
+## Containers
+
+`GET /containers`
+
+Returns a list of possible container types.
+
+`POST /containers/request`
+
+Requests a new container type to be delivered.
+
+
+## Items
+
+`GET /items`
+
+Get the list of items that are handled by collections.
+
+
+## Types
+
+`GET /types`
+
+Returns the list of types of waste, e.g. garden, mixed paper and card.
+
+
+## References
+
+http://madhatted.com/2013/3/19/suggested-rest-api-practices
+
+
 # Performance dashboard
 
 Sollihull have worked with GDS to create a prototype missed bin reporting dashboard:
