@@ -3,6 +3,10 @@ User needs are being captured on this [Trello board](https://trello.com/b/ldWjcV
 
 # API
 
+All the operations below would sit under an API endpoint such as:
+
+`http://example.com/waste/v1`
+
 ## Collections
 
 `GET /collections`
