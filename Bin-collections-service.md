@@ -23,7 +23,7 @@ Subscribe to a collection.
 
 `GET /collections/missed`
 
-Returns a list of missed collectiona.
+Returns a list of missed collections.
 
 `POST /collections/missed`
 
