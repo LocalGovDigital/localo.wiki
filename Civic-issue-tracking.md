@@ -6,6 +6,6 @@
 
 * West Berkshire: http://www.westberks.gov.uk/webservices/open311.asmx
 * Southampton
-* Barnet
+* Barnet: http://barnet.fixmystreet.com/open311
 
 
