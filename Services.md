@@ -32,3 +32,6 @@ http://opendatacommunities.org/data/dev-local-authorities
 
 All local authorities are defined and their services listed as linked data using schema.org.
 
+# Directories
+
+* http://www.useyourcommunity.co.uk/
