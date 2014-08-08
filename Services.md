@@ -35,3 +35,5 @@ All local authorities are defined and their services listed as linked data using
 # Directories
 
 * http://www.useyourcommunity.co.uk/
+* https://socialsca.pe/#/entries
+* http://www.healthycitydirectory.co.uk/
