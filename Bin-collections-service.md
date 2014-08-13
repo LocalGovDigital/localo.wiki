@@ -178,3 +178,21 @@ http://new.surreycc.gov.uk/environment-housing-and-planning/waste-and-recycling/
 
 http://www.woking.gov.uk/environment/wasterecycle/recyclingatoz/directory
 
+**Northampton and Daventry**
+
+Types of collection offered at Northampton and Daventry
+
+#### Recycling
+Weekly (includes glass, food, card and plastic/metal each in separate containers) but on two different rounds and is applicable to every property in the area
+
+#### Refuse Bags
+Weekly on a given day
+
+#### Garden Waste
+Service request for a specific date (only available for those people on bagged refuse collections) and you can only book a single date at a time
+
+#### Refuse Collection Wheelie Bin
+Fortnightly on a given day
+
+### Garden Waste Wheelie Bin
+Fortnightly on a given day
