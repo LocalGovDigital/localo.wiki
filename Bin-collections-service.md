@@ -1,5 +1,48 @@
 User needs are being captured on this [Trello board](https://trello.com/b/ldWjcVF8/localo-waste).
 
+# Schema Proposals
+
+### WasteItem
+An item that can or cannot be collected as recycling or waste
+
+#### Properties
+  * name: tissue
+
+### WasteType
+A grouping for items to be identified as waste
+
+#### Properties
+  * Name: garden waste
+  * Recycling: true / false
+  * Allowed Items: [list, of, items]
+  * Disallowed Items: [list, of, items]
+
+### Schedule
+A repeatable event
+
+#### Properties
+* Day: "SU" / "MO" / "TU" / "WE" / "TH" / "FR" / "SA"
+* Hour: 0-23
+* Minute: 0-59
+* Frequency: "SECONDLY" / "MINUTELY" / "HOURLY" / "DAILY" / "WEEKLY" / "MONTHLY" / "YEARLY"
+* Interval: 1 / 2 / 3 / 4 
+
+### WasteContainer
+A container is a physical thing that holds a waste type
+
+#### Properties
+
+* WasteType
+* size: (in litres)
+* color: (common name)
+* type: (bin / bag / box / 'caddie' *cough* )
+
+### WasteCollection
+A collection describes what waste is collected and when
+
+#### Properties
+* container (what)
+* schedule (when)
 
 # API
 
@@ -135,48 +178,3 @@ http://new.surreycc.gov.uk/environment-housing-and-planning/waste-and-recycling/
 
 http://www.woking.gov.uk/environment/wasterecycle/recyclingatoz/directory
 
-# Schema Proposals
-
-### WasteItem
-An item that can or cannot be collected as recycling or waste
-
-#### Properties
-  * Name: tissue
-  * Recycle: false
-  * Refuse: true
-
-### WasteType
-A grouping for items to be identified as waste
-
-#### Properties
-  * Name: garden waste
-  * Recycling: true / false
-  * Allowed Items: [list, of, items]
-  * Disallowed Items: [list, of, items]
-
-### Schedule
-A repeatable event
-
-#### Properties
-* Day: "SU" / "MO" / "TU" / "WE" / "TH" / "FR" / "SA"
-* Hour: 0-23
-* Minute: 0-59
-* Frequency: "SECONDLY" / "MINUTELY" / "HOURLY" / "DAILY" / "WEEKLY" / "MONTHLY" / "YEARLY"
-* Interval: 1 / 2 / 3 / 4 
-
-### WasteContainer
-A container is a physical thing that holds a waste type
-
-#### Properties
-
-* WasteType
-* Size: (in litres)
-* Color: (common name)
-* Type: (bin / bag / box / 'caddie' *cough* )
-
-### WasteCollection
-A collection describes what waste is collected and when
-
-#### Properties
-* Container (what)
-* Schedule (when)
