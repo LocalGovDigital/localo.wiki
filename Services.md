@@ -37,3 +37,10 @@ All local authorities are defined and their services listed as linked data using
 * http://www.useyourcommunity.co.uk/
 * https://socialsca.pe/#/entries
 * http://www.healthycitydirectory.co.uk/
+
+# Local offer
+
+The local offer is a requirement Department for Education’s Children and Families Bill, to publish support for children with special needs.
+
+* http://www.northyorks.gov.uk/article/26714/Special-educational-needs---local-offer
+* http://www.openobjects.com/?post_type=familyinformation&p=1970
