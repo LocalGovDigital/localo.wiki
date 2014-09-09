@@ -2,7 +2,7 @@
 
 [Planning applications](http://schemas.opendata.esd.org.uk/PlanningApplications) 
 
-[API implmentation](https://github.com/AstunTechnology/planning-hub) (see also the [API documentation](http://hub-dev.astun.co.uk/)).
+[API implementation](https://github.com/AstunTechnology/planning-hub) (see also the [API documentation](http://hub-dev.astun.co.uk/)).
 
 ### Example
 
