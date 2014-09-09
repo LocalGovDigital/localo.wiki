@@ -1,6 +1,8 @@
-## Standards
+## Local government open data schema
 
-[Suggested Planning Standard](http://schemas.opendata.esd.org.uk/PlanningApplications/LocalOpenDataIncentiveSchemePlanningApplicationsSchemaGuidance.pdf) and its corresponding [API Implmentation](https://github.com/AstunTechnology/planning-hub)
+[Planning applications](http://schemas.opendata.esd.org.uk/PlanningApplications) 
+
+[API implmentation](https://github.com/AstunTechnology/planning-hub) (see also the [API documentation](http://hub-dev.astun.co.uk/)).
 
 ## Other resources
 
