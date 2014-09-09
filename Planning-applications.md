@@ -1,6 +1,8 @@
-## Existing work
+## Standards
 
 [Suggested Planning Standard](http://schemas.opendata.esd.org.uk/PlanningApplications/LocalOpenDataIncentiveSchemePlanningApplicationsSchemaGuidance.pdf) and its corresponding [API Implmentation](https://github.com/AstunTechnology/planning-hub)
+
+## Other resources
 
 OpenlyLocal scrape data for a number of councils and provide that as HTML, XML, JSON:
 
