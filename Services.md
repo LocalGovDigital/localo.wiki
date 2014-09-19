@@ -34,9 +34,16 @@ All local authorities are defined and their services listed as linked data using
 
 # Directories
 
+## Platforms
+
+* [ALISS](http://www.aliss.org/)
+
+## Examples
+
 * http://www.useyourcommunity.co.uk/
 * https://socialsca.pe/#/entries
 * http://www.healthycitydirectory.co.uk/
+
 
 # Local offer
 
@@ -48,3 +55,5 @@ The local offer is a requirement Department for Education’s Children and Famil
 ## Examples
 
 * https://www.surreysendlo.co.uk/
+
+# ALISS
