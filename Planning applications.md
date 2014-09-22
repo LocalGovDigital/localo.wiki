@@ -66,6 +66,74 @@ OpenlyLocal scrape data for a number of councils and provide that as HTML, XML, 
 
 http://openlylocal.com/councils/12/planning_applications.html
 
+and as a JSON example:
+
+```
+{
+
+    "planning_application": {
+        "address": "27 Hillyard Street London SW9 0NJ",
+        "retrieved_at": "2013-05-09T16:15:23Z",
+        "postcode": "SW9 0NJ",
+        "council": [
+            {
+                "address": "Town Hall, Brixton Hill, London SW2 1RW",
+                "updated_at": "2013-10-01T00:10:04Z",
+                "url": "http://www.lambeth.gov.uk/",
+                "lng": -0.11663,
+                "id": 12,
+                "openlylocal_url": "http://openlylocal.com/councils/12-London-Borough-of-Lambeth",
+                "lat": 51.4603
+            },
+            {
+                "url": "http://www.lambeth.gov.uk/",
+                "id": 12,
+                "openlylocal_url": "http://openlylocal.com/councils/12-London-Borough-of-Lambeth"
+            }
+        ],
+        "updated_at": "2013-05-09T16:15:23Z",
+        "comment_url": null,
+        "url": "http://planning.lambeth.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=MMIYNTBO03I00",
+        "uid": "13/01931/LDCE",
+        "lng": -0.114112939764581,
+        "id": 3507346,
+        "openlylocal_url": "http://openlylocal.com/planning_applications/3507346-Planning-Application-13-01931-LDCE-27-Hillyard-Street-London-SW9-0-",
+        "description": "Application for a Certificate of Lawful Development (Existing) with respect to conversion of flat 13 into 2 self contained flats together with the enlargement of flat 6 to inoroporate part of roof terrace.",
+        "decision": "Not Available",
+        "application_type": "Certificate of Lawful Use existing",
+        "status": null,
+        "lat": 51.4739995823152,
+        "other_attributes": {
+            "permission_expires_date": "Not Available",
+            "environmental_assessment_requested": "No",
+            "consultation_end_date": "Thu 16 May 2013",
+            "appeal_decision": "Not Available",
+            "consultation_start_date": null,
+            "decision_level": "Not Available",
+            "decision_published_date": null,
+            "alternative_reference": null,
+            "ward_name": "Vassall",
+            "decision_date": null,
+            "appeal_status": "Not Available",
+            "target_decision_date": "Wed 03 Jul 2013",
+            "meeting_date": "Not Available",
+            "determination_deadline_date": null,
+            "agent_address": "Downe House 303 High Street Orpington Kent BR6 0NN",
+            "date_received": "Wed 08 May 2013",
+            "last_advertised_date": null,
+            "agent_company_name": "Not Available",
+            "case_officer": "Mr Richard McFerran",
+            "date_validated": "Wed 08 May 2013",
+            "parish_council": null,
+            "decision_issued_date": "Not Available",
+            "agent_name": "Robinson Escott Planning",
+            "latest_advertisement_expiry_date": "Not Available",
+            "agent_telephone_number": "020 7407 9394"
+        }
+    }
+}
+```
+
 
 http://www.planningfinder.co.uk/
 
