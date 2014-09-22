@@ -6,7 +6,7 @@
 
 ### Example
 
-```
+```json
 {
 
     "geometry": {
@@ -68,7 +68,7 @@ http://openlylocal.com/councils/12/planning_applications.html
 
 and as a JSON example:
 
-```
+```json
 {
 
     "planning_application": {
