@@ -37,15 +37,6 @@ A container is a physical thing that holds a waste type
 * color: (common name)
 * type: (bin / bag / box / 'caddie' *cough* )
 
-### WasteCollection
-A collection is a description of what waste is collected and when and where as a single instance. An object derived from WasteRound
-
-#### Properties
-* container (what)
-* datetime (when)
-* property
-* round
-
 ### WasteRound
 A round describes a list of locations to be collected from and the containers that should be collected attached to a schedule.
 
@@ -54,6 +45,15 @@ A round describes a list of locations to be collected from and the containers th
 * properties (a list of uprns)
 * containers (a list of containers)
 * schedule
+
+### WasteCollection
+A collection is a description of what waste is collected and when and where as a single instance. An object derived from WasteRound
+
+#### Properties
+* container (what)
+* datetime (when)
+* property
+* round
 
 
 # API
