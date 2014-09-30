@@ -1,5 +1,8 @@
 User needs are being captured on this [Trello board](https://trello.com/b/ldWjcVF8/localo-waste).
 
+* [OpenDataCommunities resource](http://opendatacommunities.org/resource?uri=http%3A%2F%2Fid.esd.org.uk%2Fservice%2F524)
+* [ESD service](http://standards.esd.org.uk/?uri=service%2F524&tab=details)
+
 # Schema Proposals
 
 ### WasteItem
