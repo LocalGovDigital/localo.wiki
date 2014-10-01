@@ -68,7 +68,7 @@ A round describes a list of locations to be collected from and the containers th
 A collection is a description of what waste is collected and when and where as a single instance. An object derived from WasteRound
 
 #### Properties
-* container (what)
+* waste type
 * datetime (when)
 * property
 * round
