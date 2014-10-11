@@ -140,3 +140,7 @@ and as a JSON example:
 
 ## Ideas
 http://dataunlocked.co.uk/a-modest-proposal-for-an-api-to-query-planning-data/
+
+## Apps
+
+http://thecreativeexchange.org/open-planning
