@@ -49,6 +49,15 @@ All local authorities are defined and their services listed as linked data using
 * http://www.healthycitydirectory.co.uk/
 * http://www.e.volve.org.uk
 
+### Leicestershire APIs
+
+https://plus.google.com/u/0/+AnneJones3/posts/RCApf2yJk4w
+
+http://hinckley-bosworth.gov.uk/
+
+http://apis.leicestershirecommunity.com/atoz-items.html
+
+
 
 # Local offer
 
