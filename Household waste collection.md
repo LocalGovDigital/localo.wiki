@@ -216,6 +216,7 @@ Includes:
 * A-Z directory
 * [Where recyclables go](http://www.oxford.gov.uk/PageRender/decER/Where_Recyclables_Go_occw.htm) information
 * Recycle4Oxford twitter account
+* [SMS reminder service](http://www.oxford.gov.uk/PageRender/decER/Refuse_collection_days_occw.htm)
 
 **Surrey**
 
