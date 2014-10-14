@@ -1,5 +1,7 @@
 User needs are being captured on this [Trello board](https://trello.com/b/ldWjcVF8/localo-waste).
 
+# ESD reference
+
 * [OpenDataCommunities resource](http://opendatacommunities.org/resource?uri=http%3A%2F%2Fid.esd.org.uk%2Fservice%2F524)
 * [ESD service](http://standards.esd.org.uk/?uri=service%2F524&tab=details)
 
@@ -16,7 +18,6 @@ User needs are being captured on this [Trello board](https://trello.com/b/ldWjcV
 * Syringe disposal
 
 Full list of [ESD Waste management services](http://standards.esd.org.uk/?uri=function%2F38&tab=details)
-
 
 # Schema Proposals
 
@@ -199,6 +200,22 @@ https://www2.guildford.gov.uk/Services/CustomerPoint/Cleansing/Property/10006140
   <Usrn>16001768</Usrn>
 </Collection>
 ```
+
+**Lincoln**
+
+https://forms.lincoln.gov.uk/popup.aspx/RenderForm/?F.Name=hGEM3QvHQX7
+
+* Offers Google Calendar
+
+**Oxford**
+
+http://www.oxford.gov.uk/PageRender/decER/Whatgoesintoeachcontainer.htm
+
+Includes:
+* Requesting/downloading stickers
+* A-Z directory
+* [Where recyclables go](http://www.oxford.gov.uk/PageRender/decER/Where_Recyclables_Go_occw.htm) information
+* Recycle4Oxford twitter account
 
 **Surrey**
 
