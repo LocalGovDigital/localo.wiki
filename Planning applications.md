@@ -62,6 +62,8 @@
 ```
 ## Other resources
 
+### OpenlyLocal
+
 OpenlyLocal scrape data for a number of councils and provide that as HTML, XML, JSON:
 
 http://openlylocal.com/councils/12/planning_applications.html
@@ -133,6 +135,34 @@ and as a JSON example:
     }
 }
 ```
+
+### Planning Alerts AU
+
+http://api.planningalerts.org.au/applications.js?bottom_left_lat=-38.556757&bottom_left_lng=140.83374&top_right_lat=-29.113775&top_right_lng=153.325195
+
+```json
+{
+application: {
+address: "8 Orchid Drive Kootingal NSW 2352",
+comment_url: "mailto:trc@tamworth.nsw.gov.au",
+council_reference: "PRIV113/2015",
+date_received: "2014-10-14",
+date_scraped: "2014-10-16T01:17:56Z",
+description: "Complying Development Certificate",
+id: 461612,
+info_url: "https://eproperty.tamworth.nsw.gov.au/ePropertyProd/P1/eTrack/eTrackApplicationDetails.aspx?r=P1.WEBGUEST&f=%24P1.ETR.APPDET.VIW&ApplicationId=PRIV113%2F2015",
+lat: -31.053868,
+lng: 151.0547295,
+no_alerted: null,
+on_notice_from: null,
+on_notice_to: null,
+authority: {
+full_name: "Tamworth Regional Council"
+}
+}
+},
+```
+
 
 * https://buildingeye.com/
 
