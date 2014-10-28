@@ -228,6 +228,10 @@ A bespoke service created by Mike Thompson:
 
 http://sevenoaks.bintim.es/
 
+**Shropshire**
+
+http://shropshire.gov.uk/waste/binday/
+
 **Surrey**
 
 http://new.surreycc.gov.uk/environment-housing-and-planning/waste-and-recycling/a-z-of-waste-and-recycling-materials
