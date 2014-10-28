@@ -201,6 +201,10 @@ https://www2.guildford.gov.uk/Services/CustomerPoint/Cleansing/Property/10006140
 </Collection>
 ```
 
+**Lichfield**
+
+* [Bin collections API](http://www2.lichfielddc.gov.uk/data/2010/07/bin-collections/)
+
 **Lincoln**
 
 https://forms.lincoln.gov.uk/popup.aspx/RenderForm/?F.Name=hGEM3QvHQX7
@@ -217,6 +221,12 @@ Includes:
 * [Where recyclables go](http://www.oxford.gov.uk/PageRender/decER/Where_Recyclables_Go_occw.htm) information
 * Recycle4Oxford twitter account
 * [SMS reminder service](http://www.oxford.gov.uk/PageRender/decER/Refuse_collection_days_occw.htm)
+
+**Sevenoaks**
+
+A bespoke service created by Mike Thompson:
+
+http://sevenoaks.bintim.es/
 
 **Surrey**
 
