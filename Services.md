@@ -13,7 +13,9 @@ https://www.openreferral.org/
 
 A project in the US to create a specification for community resources.
 
-## Ohana
+### Ohana API
+
+Ohana is the reference implementation of the Open Referral specification and provides and API for services information.
 
 http://ohanapi.org/
 
