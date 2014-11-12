@@ -8,6 +8,18 @@ http://schema.org/GovernmentService
 
 http://blog.schema.org/2013/08/vocabulary-for-describing-civic-services.html
 
+
+### Open Data Communities (UK)
+
+http://opendatacommunities.org/data/dev-local-authorities
+
+All local authorities are defined and their services listed as linked data using schema.org.
+
+#### Services explorer
+
+* [Exploring what Local Authorities do for you](http://openviz.wordpress.com/2014/02/15/discover-and-explore-local-authority-services/)
+* [Services app](http://dclgapps.communities.gov.uk/lacontacts/lacontacts.html)
+
 ### Open Referral (USA)
 https://www.openreferral.org/
 
@@ -31,12 +43,6 @@ Projects:
 
 * https://github.com/City-of-Helsinki/servicemap
 * https://github.com/City-of-Helsinki/smbackend
-
-### Open Data Communities (UK)
-
-http://opendatacommunities.org/data/dev-local-authorities
-
-All local authorities are defined and their services listed as linked data using schema.org.
 
 ## Directories
 
