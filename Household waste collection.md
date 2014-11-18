@@ -19,7 +19,10 @@ User needs are being captured on this [Trello board](https://trello.com/b/ldWjcV
 
 Full list of [ESD Waste management services](http://standards.esd.org.uk/?uri=function%2F38&tab=details)
 
-# Schema Proposals
+# Schema proposals
+
+The current data model and API is being developed in [this sheet](https://docs.google.com/spreadsheets/d/1_bU2atOM4Jr26tiEa2wmZJBW0LPYxWvXTNEJkkn4rho/edit#gid=722369640). 
+It supersedes the notes below. 
 
 ### WasteItem
 An item that can or cannot be collected as recycling or waste
