@@ -44,6 +44,10 @@ Projects:
 * https://github.com/City-of-Helsinki/servicemap
 * https://github.com/City-of-Helsinki/smbackend
 
+### Open Local Information Directory (Sheffield, UK)
+
+https://github.com/ianibo/OpenLocalInformationDirectory
+
 ## Directories
 
 ### Platforms
